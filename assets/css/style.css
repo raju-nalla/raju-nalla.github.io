@@ -1,0 +1,125 @@
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0B1120;
+    color:#F8FAFC;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.custom-navbar{
+
+    background:#111827;
+
+    padding:18px 0;
+
+}
+
+.logo{
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:#3B82F6 !important;
+
+}
+
+.nav-link{
+
+    color:white !important;
+
+    margin-left:20px;
+
+}
+
+.nav-link:hover{
+
+    color:#3B82F6 !important;
+
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+.intro{
+
+    color:#3B82F6;
+
+    font-size:20px;
+
+}
+
+.hero h1{
+
+    font-size:64px;
+
+    font-weight:700;
+
+}
+
+.hero h2{
+
+    color:#06B6D4;
+
+    margin:20px 0;
+
+}
+
+.hero-text{
+
+    color:#94A3B8;
+
+    line-height:1.8;
+
+    max-width:600px;
+
+}
+
+.hero-card{
+
+    background:#111827;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0 0 30px rgba(0,0,0,.3);
+
+}
+
+.badge{
+
+    margin:8px;
+
+    padding:10px 15px;
+
+    font-size:15px;
+
+}
