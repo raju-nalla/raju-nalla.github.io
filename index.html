@@ -1,173 +1,1130 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-    <title>Raju Nalla | Data Engineer</title>
+    <title>Raju Nalla | Azure & Snowflake Data Engineer</title>
 
-    <meta name="description" content="Azure & Snowflake Data Engineer Portfolio">
+    <meta name="description"
+          content="Portfolio of Raju Nalla - Azure, Snowflake, Databricks & SQL Data Engineer specializing in enterprise ETL, cloud migration and scalable data platforms.">
 
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="keywords"
+          content="Azure Data Engineer, Snowflake, Databricks, SQL, PySpark, Data Engineering, Portfolio">
+
+    <meta name="author"
+          content="Raju Nalla">
+
+    <!-- Bootstrap -->
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
 
     <!-- Bootstrap Icons -->
-    <link rel="stylesheet"
-          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-          <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="stylesheet"
+          href="assets/css/style.css">
+
 </head>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<body>
 
-    <script src="assets/js/script.js"></script>
+<!-- ==========================================================
+     NAVBAR
+=========================================================== -->
 
-    <body>
+<nav class="navbar navbar-expand-lg fixed-top glass-nav">
 
-    <!-- ================= NAVBAR ================= -->
+    <div class="container">
 
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
-        <div class="container">
+        <a class="navbar-brand fw-bold"
+           href="#">
+            Raju Nalla
+        </a>
 
-            <a class="navbar-brand logo" href="#">
-                RN.
-            </a>
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
 
-            <button class="navbar-toggler"
-                type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#navbar">
+            <span class="navbar-toggler-icon"></span>
 
-                <span class="navbar-toggler-icon"></span>
+        </button>
 
-            </button>
+        <div
+            class="collapse navbar-collapse"
+            id="navbarNav">
 
-            <div class="collapse navbar-collapse" id="navbar">
+            <ul class="navbar-nav ms-auto">
 
-                <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active"
+                       href="#home">Home</a>
+                </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link active" href="#">Home</a>
-                    </li>
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="#about">About</a>
+                </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">About</a>
-                    </li>
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="#experience">Experience</a>
+                </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Skills</a>
-                    </li>
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="#projects">Projects</a>
+                </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Projects</a>
-                    </li>
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="#skills">Skills</a>
+                </li>
 
-                    <li class="nav-item">
-                        <a class="nav-link" href="#">Contact</a>
-                    </li>
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="#certifications">Certifications</a>
+                </li>
 
-                </ul>
+                <li class="nav-item">
+                    <a class="nav-link"
+                       href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- ==========================================================
+     HERO
+=========================================================== -->
+
+<section id="home" class="hero">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- Left Side -->
+
+            <div class="col-lg-7,">
+
+                <span class="hero-badge">
+                    👋 Hello, I'm
+                </span>
+
+                <h1 class="display-3 fw-bold mt-3">
+
+                    Raju
+                    <span class="text-primary">
+                        Nalla
+                    </span>
+
+                </h1>
+
+                <h3 class="typing-text mt-3">
+
+                    <span id="typing"></span>
+
+                </h3>
+
+                <p class="lead mt-4">
+
+                    Designing scalable cloud-native data platforms using
+                    Azure, Snowflake, Databricks, PySpark, SQL and
+                    Microsoft Fabric.
+
+                </p>
+
+                <div class="hero-buttons mt-5">
+
+                    <a href="assets/resume.pdf"
+                       class="btn btn-primary btn-lg me-3"
+                       target="_blank">
+
+                        Download Resume
+
+                    </a>
+
+                    <a href="https://github.com/YOUR_GITHUB"
+                       class="btn btn-outline-light btn-lg me-3"
+                       target="_blank">
+
+                        GitHub
+
+                    </a>
+
+                    <a href="https://linkedin.com/in/YOUR_LINKEDIN"
+                       class="btn btn-outline-info btn-lg"
+                       target="_blank">
+
+                        LinkedIn
+
+                    </a>
+
+                </div>
+
+                <div class="row text-center mt-5">
+
+                    <div class="col-3">
+
+                        <h2>4+</h2>
+
+                        <small>Years</small>
+
+                    </div>
+
+                    <div class="col-3">
+
+                        <h2>15+</h2>
+
+                        <small>Pipelines</small>
+
+                    </div>
+
+                    <div class="col-3">
+
+                        <h2>3+</h2>
+
+                        <small>Clouds</small>
+
+                    </div>
+
+                    <div class="col-3">
+
+                        <h2>3</h2>
+
+                        <small>Certifications</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Right Side -->
+
+            <div class="col-lg-5 text-center">
+
+                <img src="assets/profile.png"
+                     class="img-fluid profile-image"
+                     alt="Raju Nalla">
+
+                <div class="tech-stack mt-4">
+
+                    <img src="assets/azure.png">
+
+                    <img src="assets/snowflake.png">
+
+                    <img src="assets/databricks.png">
+
+                    <img src="assets/fabric.png">
+
+                </div>
 
             </div>
 
         </div>
-    </nav>
 
+    </div>
 
-    <!-- ================= HERO ================= -->
+</section>
 
-    <section class="hero">
+<!-- ==========================================================
+     ABOUT
+=========================================================== -->
+
+<section id="about" class="about py-5">
 
     <div class="container">
 
-    <div class="row align-items-center">
+        <div class="section-title">
+            <span>About Me</span>
+            <h2>Who I Am</h2>
+            <p>
+                Passionate about building scalable cloud-native data platforms
+                and modern analytics solutions.
+            </p>
+        </div>
 
-    <div class="col-lg-7">
+        <div class="row align-items-center">
 
-    <p class="intro">
+            <!-- Left Side -->
 
-    👋 Hello, I'm
+            <div class="col-lg-5 slide-left">
 
-    </p>
+                <div class="about-img">
 
-    <h1>
+                    <img src="assets/profile.png"
+                         class="img-fluid rounded-4"
+                         alt="Raju Nalla">
 
-    Raju Nalla
+                    <div class="experience-box">
 
-    </h1>
+                        <h3>4+</h3>
+                        <p>Years Experience</p>
 
-    <h2>
+                    </div>
 
-    Azure & Snowflake Data Engineer
+                </div>
 
-    </h2>
+            </div>
 
-    <p class="hero-text">
+            <!-- Right Side -->
 
-    Building scalable cloud data platforms,
-    enterprise ETL pipelines and modern data
-    engineering solutions.
+            <div class="col-lg-7 fade-up">
 
-    </p>
+                <div class="about-content">
 
-    <div class="mt-4">
+                    <h3>
+                        Azure & Snowflake Data Engineer
+                    </h3>
 
-    <a href="#" class="btn btn-primary btn-lg me-3">
+                    <p>
 
-    View Projects
+                        I'm <strong>Raju Nalla</strong>, a Cloud Data Engineer with
+                        4+ years of experience in designing, developing, and
+                        optimizing enterprise-scale data platforms using Azure,
+                        Snowflake, Databricks, PySpark, SQL, and Microsoft Fabric.
 
-    </a>
+                    </p>
 
-    <a href="#" class="btn btn-outline-light btn-lg">
+                    <p>
 
-    Download Resume
+                        I specialize in building scalable ETL/ELT pipelines,
+                        modern data warehouses, cloud migration solutions,
+                        and analytics platforms that transform raw data into
+                        business insights.
 
-    </a>
+                    </p>
+
+                    <ul class="about-list">
+
+                        <li>
+                            ✔ Azure Data Factory & Azure Databricks
+                        </li>
+
+                        <li>
+                            ✔ Snowflake Data Cloud
+                        </li>
+
+                        <li>
+                            ✔ PySpark & SQL Development
+                        </li>
+
+                        <li>
+                            ✔ Microsoft Fabric & OneLake
+                        </li>
+
+                        <li>
+                            ✔ SQL Server to Snowflake Migration
+                        </li>
+
+                        <li>
+                            ✔ Data Warehouse & Lakehouse Solutions
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
 
     </div>
 
+</section>
+<!-- ==========================================================
+     EXPERIENCE
+=========================================================== -->
+
+<section id="experience" class="section-padding">
+
+    <div class="container">
+
+        <div class="section-header text-center">
+
+            <span class="section-tag">
+
+                Experience
+
+            </span>
+
+            <h2 class="section-title">
+
+                Professional Journey
+
+            </h2>
+
+            <p class="section-subtitle">
+
+                Delivering scalable cloud data engineering solutions,
+                enterprise ETL pipelines and modern analytics platforms.
+
+            </p>
+
+        </div>
+
+        <div class="timeline">
+
+            <!-- EXPERIENCE 1 -->
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-card">
+
+                    <div class="d-flex justify-content-between flex-wrap">
+
+                        <div>
+
+                            <h3>
+
+                                Azure Data Engineer
+
+                            </h3>
+
+                            <h5>
+
+                                Tata Consultancy Services (TCS)
+
+                            </h5>
+
+                        </div>
+
+                        <span class="timeline-date">
+
+                            May 2022 – Present
+
+                        </span>
+
+                    </div>
+
+                    <p class="timeline-location">
+
+                        Hyderabad, India
+
+                    </p>
+
+                    <ul class="timeline-list">
+
+                        <li>
+                            Designed and maintained Azure Data Factory pipelines for enterprise ETL workflows.
+                        </li>
+
+                        <li>
+                            Developed scalable PySpark notebooks in Azure Databricks for data transformation and processing.
+                        </li>
+
+                        <li>
+                            Built Bronze and Silver layer pipelines using Delta Lake architecture.
+                        </li>
+
+                        <li>
+                            Optimized SQL queries and ETL workflows to improve overall performance and reliability.
+                        </li>
+
+                        <li>
+                            Worked with Azure Data Lake Storage Gen2 for secure cloud-based storage.
+                        </li>
+
+                        <li>
+                            Participated in SQL Server to Snowflake migration planning and validation activities.
+                        </li>
+
+                        <li>
+                            Collaborated with cross-functional teams following Agile delivery practices.
+                        </li>
+
+                    </ul>
+
+                    <div class="experience-tags">
+
+                        <span>Azure Data Factory</span>
+
+                        <span>Databricks</span>
+
+                        <span>PySpark</span>
+
+                        <span>SQL</span>
+
+                        <span>ADLS Gen2</span>
+
+                        <span>Delta Lake</span>
+
+                        <span>Git</span>
+
+                        <span>Snowflake</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- EXPERIENCE 2 -->
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-card">
+
+                    <div class="d-flex justify-content-between flex-wrap">
+
+                        <div>
+
+                            <h3>
+
+                                Continuous Learning & Certifications
+
+                            </h3>
+
+                            <h5>
+
+                                Cloud & Data Engineering
+
+                            </h5>
+
+                        </div>
+
+                        <span class="timeline-date">
+
+                            Ongoing
+
+                        </span>
+
+                    </div>
+
+                    <p>
+
+                        Continuously expanding expertise through
+                        certifications, hands-on cloud projects and
+                        enterprise migration implementations.
+
+                    </p>
+
+                    <div class="experience-tags">
+
+                        <span>SnowPro Core</span>
+
+                        <span>Azure</span>
+
+                        <span>Microsoft Fabric</span>
+
+                        <span>Snowflake</span>
+
+                        <span>GitHub</span>
+
+                        <span>CI/CD</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
     </div>
 
-    <div class="col-lg-5 text-center">
+</section>
 
-    <div class="hero-card">
+<!-- ==========================================================
+     FEATURED PROJECTS
+=========================================================== -->
 
-    <h3>Tech Stack</h3>
+<section id="projects" class="section-padding">
 
-    <div class="badge-area">
+    <div class="container">
 
-    <span class="badge bg-primary">Azure</span>
+        <div class="section-header text-center">
 
-    <span class="badge bg-info">Snowflake</span>
+            <span class="section-tag">
 
-    <span class="badge bg-success">Python</span>
+                Featured Projects
 
-    <span class="badge bg-warning text-dark">SQL</span>
+            </span>
 
-    <span class="badge bg-danger">PySpark</span>
+            <h2 class="section-title">
+
+                Enterprise & Cloud Data Engineering Projects
+
+            </h2>
+
+            <p class="section-subtitle">
+
+                A selection of projects demonstrating cloud data engineering,
+                ETL development, migration strategies and analytics solutions.
+
+            </p>
+
+        </div>
+                <div class="row g-4">
+
+            <!-- =====================================================
+                 PROJECT 1
+            ====================================================== -->
+
+            <div class="col-lg-4">
+
+                <div class="project-card">
+
+                    <div class="project-image">
+
+                        <i class="bi bi-database-fill-gear"></i>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+
+                            Enterprise Migration
+
+                        </span>
+
+                        <h3>
+
+                            SQL Server → Snowflake Migration
+
+                        </h3>
+
+                        <p>
+
+                            Enterprise migration project demonstrating
+                            SQL Server object conversion to Snowflake,
+                            schema validation, SQL compatibility,
+                            SnowConvert AI assessment, documentation,
+                            testing strategy and deployment workflow.
+
+                        </p>
+
+                        <div class="project-tags">
+
+                            <span>Snowflake</span>
+                            <span>SQL Server</span>
+                            <span>SnowConvert AI</span>
+                            <span>SQL</span>
+
+                        </div>
+
+                        <div class="project-links mt-4">
+
+                            <a href="#"
+                               class="btn btn-sm btn-primary-custom">
+
+                                <i class="bi bi-github"></i>
+
+                                GitHub
+
+                            </a>
+
+                            <a href="#"
+                               class="btn btn-sm btn-outline-custom">
+
+                                Details
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- =====================================================
+                 PROJECT 2
+            ====================================================== -->
+
+            <div class="col-lg-4">
+
+                <div class="project-card">
+
+                    <div class="project-image">
+
+                        <i class="bi bi-cloud-arrow-up-fill"></i>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+
+                            Azure Data Engineering
+
+                        </span>
+
+                        <h3>
+
+                            Azure ETL Pipeline
+
+                        </h3>
+
+                        <p>
+
+                            Built cloud-native ETL pipelines using
+                            Azure Data Factory, Azure Databricks,
+                            ADLS Gen2 and Delta Lake with Bronze and
+                            Silver layers, incremental loading and
+                            performance optimization.
+
+                        </p>
+
+                        <div class="project-tags">
+
+                            <span>ADF</span>
+                            <span>Databricks</span>
+                            <span>PySpark</span>
+                            <span>Delta Lake</span>
+
+                        </div>
+
+                        <div class="project-links mt-4">
+
+                            <a href="#"
+                               class="btn btn-sm btn-primary-custom">
+
+                                <i class="bi bi-github"></i>
+
+                                GitHub
+
+                            </a>
+
+                            <a href="#"
+                               class="btn btn-sm btn-outline-custom">
+
+                                Details
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- =====================================================
+                 PROJECT 3
+            ====================================================== -->
+
+            <div class="col-lg-4">
+
+                <div class="project-card">
+
+                    <div class="project-image">
+
+                        <i class="bi bi-diagram-3-fill"></i>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+
+                            Microsoft Fabric
+
+                        </span>
+
+                        <h3>
+
+                            Fabric Lakehouse
+
+                        </h3>
+
+                        <p>
+
+                            Designed an end-to-end Microsoft Fabric
+                            solution using OneLake, Data Factory,
+                            Lakehouse, Fabric Notebooks and Power BI
+                            to build a modern analytics platform.
+
+                        </p>
+
+                        <div class="project-tags">
+
+                            <span>Fabric</span>
+                            <span>OneLake</span>
+                            <span>Power BI</span>
+                            <span>Lakehouse</span>
+
+                        </div>
+
+                        <div class="project-links mt-4">
+
+                            <a href="#"
+                               class="btn btn-sm btn-primary-custom">
+
+                                <i class="bi bi-github"></i>
+
+                                GitHub
+
+                            </a>
+
+                            <a href="#"
+                               class="btn btn-sm btn-outline-custom">
+
+                                Details
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
 
     </div>
 
-    </div>
+</section>
+
+<!-- ==========================================================
+     TECHNICAL SKILLS
+=========================================================== -->
+
+<section id="skills" class="section-padding">
+
+    <div class="container">
+
+        <div class="section-header text-center">
+
+            <span class="section-tag">
+
+                Technical Skills
+
+            </span>
+
+            <h2 class="section-title">
+
+                Technologies & Expertise
+
+            </h2>
+
+            <p class="section-subtitle">
+
+                Cloud technologies, programming languages,
+                databases and tools used in modern data engineering.
+
+            </p>
+
+        </div>
+                <div class="row g-4">
+
+            <!-- Cloud Technologies -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="skill-card">
+
+                    <i class="bi bi-cloud-fill skill-icon"></i>
+
+                    <h4>Cloud</h4>
+
+                    <ul>
+                        <li>Microsoft Azure</li>
+                        <li>Snowflake</li>
+                        <li>Microsoft Fabric</li>
+                        <li>Azure Storage</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- Data Engineering -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="skill-card">
+
+                    <i class="bi bi-diagram-3-fill skill-icon"></i>
+
+                    <h4>Data Engineering</h4>
+
+                    <ul>
+                        <li>Azure Data Factory</li>
+                        <li>Azure Databricks</li>
+                        <li>Delta Lake</li>
+                        <li>ETL / ELT</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- Programming -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="skill-card">
+
+                    <i class="bi bi-code-slash skill-icon"></i>
+
+                    <h4>Programming</h4>
+
+                    <ul>
+                        <li>SQL</li>
+                        <li>Python</li>
+                        <li>PySpark</li>
+                        <li>Git</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <!-- Databases -->
+
+            <div class="col-lg-3 col-md-6">
+
+                <div class="skill-card">
+
+                    <i class="bi bi-database-fill skill-icon"></i>
+
+                    <h4>Databases</h4>
+
+                    <ul>
+                        <li>SQL Server</li>
+                        <li>Snowflake</li>
+                        <li>Azure SQL</li>
+                        <li>Delta Tables</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
 
     </div>
 
-    </div>
+</section>
+
+<!-- ==========================================================
+     CERTIFICATIONS
+=========================================================== -->
+
+<section id="certifications" class="section-padding">
+
+    <div class="container">
+
+        <div class="section-header text-center">
+
+            <span class="section-tag">Certifications</span>
+
+            <h2 class="section-title">
+
+                Professional Certifications
+
+            </h2>
+
+            <p class="section-subtitle">
+
+                Certifications that validate my cloud and data engineering expertise.
+
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4">
+
+                <div class="cert-card">
+
+                    <i class="bi bi-award-fill cert-icon"></i>
+
+                    <h4>SnowPro Core</h4>
+
+                    <p>Snowflake</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="cert-card">
+
+                    <i class="bi bi-award-fill cert-icon"></i>
+
+                    <h4>Microsoft Azure AZ-900</h4>
+
+                    <p>Microsoft</p>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4">
+
+                <div class="cert-card">
+
+                    <i class="bi bi-award-fill cert-icon"></i>
+
+                    <h4>Databricks Fundamentals</h4>
+
+                    <p>Databricks</p>
+
+                </div>
+
+            </div>
+
+        </div>
 
     </div>
 
-    </section>
+</section>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+<!-- ==========================================================
+     CONTACT
+=========================================================== -->
 
-    <script src="assets/js/script.js"></script>
+<section id="contact" class="section-padding">
+
+    <div class="container">
+
+        <div class="section-header text-center">
+
+            <span class="section-tag">Contact</span>
+
+            <h2 class="section-title">
+
+                Let's Connect
+
+            </h2>
+
+            <p class="section-subtitle">
+
+                Interested in collaborating or discussing data engineering opportunities?
+
+            </p>
+
+        </div>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-8">
+
+                <div class="contact-card">
+
+                    <div class="row">
+
+                        <div class="col-md-4 text-center mb-4">
+
+                            <i class="bi bi-envelope-fill contact-icon"></i>
+
+                            <h5>Email</h5>
+
+                            <p>your-email@gmail.com</p>
+
+                        </div>
+
+                        <div class="col-md-4 text-center mb-4">
+
+                            <i class="bi bi-linkedin contact-icon"></i>
+
+                            <h5>LinkedIn</h5>
+
+                            <p>linkedin.com/in/your-profile</p>
+
+                        </div>
+
+                        <div class="col-md-4 text-center mb-4">
+
+                            <i class="bi bi-github contact-icon"></i>
+
+                            <h5>GitHub</h5>
+
+                            <p>github.com/raju-nalla</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+     FOOTER
+=========================================================== -->
+
+<footer class="footer">
+
+    <div class="container text-center">
+
+        <h4>Raju Nalla</h4>
+
+        <p>
+
+            Azure • Snowflake • Databricks • Data Engineering
+
+        </p>
+
+        <p>
+
+            © <span id="year"></span> Raju Nalla. All Rights Reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- ==========================================================
+     JAVASCRIPT
+=========================================================== -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="assets/js/script.js"></script>
 
 </body>
-
 
 </html>
