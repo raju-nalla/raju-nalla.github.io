@@ -17,10 +17,9 @@ Professional portfolio showcasing my experience as an Azure & Snowflake Data Eng
 - Animated Skills
 - Experience Timeline
 - Project Showcase
-- Email Contact Form
-- Resume Viewer
-- Smooth Animations
+- Resume Download
+- Contact Section
 
-## Live Demo
+## Status
 
-https://raju-nalla.github.io/
+🚧 Under Development
