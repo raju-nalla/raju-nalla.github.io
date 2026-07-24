@@ -1,27 +1,26 @@
-# Raju Nalla Portfolio
+# 🚀 Raju Nalla Portfolio
 
-Welcome to my personal portfolio website.
-
-This website showcases my experience, technical skills, certifications, and data engineering projects.
+Professional portfolio showcasing my experience as an Azure & Snowflake Data Engineer.
 
 ## Tech Stack
 
 - HTML5
 - CSS3
-- Bootstrap 5
 - JavaScript
 - Bootstrap Icons
+- EmailJS
 
 ## Features
 
 - Responsive Design
-- Modern UI
-- Dark Theme
-- Interactive Navigation
+- Dark / Light Theme
+- Animated Skills
+- Experience Timeline
 - Project Showcase
-- Resume Download
-- Contact Section
+- Email Contact Form
+- Resume Viewer
+- Smooth Animations
 
-## Status
+## Live Demo
 
-🚧 Under Development
+https://raju-nalla.github.io/
