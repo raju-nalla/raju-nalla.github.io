@@ -192,31 +192,7 @@ window.addEventListener("scroll", () => {
    SCROLL REVEAL
 ========================================================== */
 
-const revealElements = document.querySelectorAll(".reveal");
 
-function reveal() {
-
-    revealElements.forEach(element => {
-
-        const windowHeight = window.innerHeight;
-
-        const revealTop = element.getBoundingClientRect().top;
-
-        const revealPoint = 120;
-
-        if (revealTop < windowHeight - revealPoint) {
-
-            element.classList.add("active");
-
-        }
-
-    });
-
-}
-
-window.addEventListener("scroll", reveal);
-
-reveal();
 
 
 /* ==========================================================
@@ -421,28 +397,6 @@ window.addEventListener("scroll", () => {
 });
 
 
-/* ======================================================
-   SKILL CARD HOVER EFFECT
-====================================================== */
-
-const skillCards = document.querySelectorAll(".skill-card");
-
-skillCards.forEach(card => {
-
-    card.addEventListener("mousemove", (e) => {
-
-        const rect = card.getBoundingClientRect();
-
-        const x = e.clientX - rect.left;
-
-        const y = e.clientY - rect.top;
-
-        card.style.setProperty("--x", `${x}px`);
-        card.style.setProperty("--y", `${y}px`);
-
-    });
-
-});
 
 
 /* ======================================================
@@ -609,6 +563,350 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
+/*==================================================
+                PROJECTS SECTION
+==================================================*/
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const projectCards = document.querySelectorAll(".project-card");
+
+    
+    // ============================
+    // Premium Hover Tilt
+    // ============================
+
+    if (window.innerWidth > 992) {
+
+        projectCards.forEach(card => {
+
+            let animationFrame;
+
+            card.addEventListener("mousemove", (e) => {
+
+                cancelAnimationFrame(animationFrame);
+
+                animationFrame = requestAnimationFrame(() => {
+
+                    const rect = card.getBoundingClientRect();
+
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+
+                    const rotateY = ((x / rect.width) - 0.5) * 8;
+                    const rotateX = ((y / rect.height) - 0.5) * -8;
+
+                    card.style.transform =
+                        `perspective(1000px)
+                         rotateX(${rotateX}deg)
+                         rotateY(${rotateY}deg)
+                         translateY(-8px)`;
+
+                });
+
+            });
+
+
+            card.addEventListener("mouseleave", () => {
+
+                cancelAnimationFrame(animationFrame);
+
+                card.style.transform =
+                    "perspective(1000px) rotateX(0) rotateY(0) translateY(0)";
+
+            });
+
+        });
+
+    }
+
+
+
+    // ============================
+    // Tech Badge Hover
+    // ============================
+
+    const techBadges = document.querySelectorAll(".project-tech span");
+
+    techBadges.forEach((badge) => {
+
+        badge.addEventListener("mouseenter", () => {
+
+            badge.style.transform = "translateY(-3px) scale(1.05)";
+
+        });
+
+        badge.addEventListener("mouseleave", () => {
+
+            badge.style.transform = "";
+
+        });
+
+    });
+
+});
+
+/*==========================================================
+                    CONTACT SECTION
+==========================================================*/
+
+/*==========================================================
+                    CONTACT SECTION
+==========================================================*/
+
+const contactForm = document.querySelector(".contact-form form");
+emailjs.init("k5uiXGSvBm4B46qt-");
+if (contactForm) {
+
+    const submitBtn = contactForm.querySelector(".contact-btn");
+    const toast = document.getElementById("toast");
+
+    contactForm.addEventListener("submit", function (e) {
+
+        e.preventDefault();
+
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const subject = document.getElementById("subject").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        // ==========================
+        // Validation
+        // ==========================
+
+        if (!name || !email || !subject || !message) {
+
+            alert("Please fill in all required fields.");
+            return;
+
+        }
+
+        const emailPattern =
+            /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        if (!emailPattern.test(email)) {
+
+            alert("Please enter a valid email address.");
+            return;
+
+        }
+
+        // ==========================
+        // Loading State
+        // ==========================
+
+        submitBtn.disabled = true;
+
+        submitBtn.innerHTML = `
+            <i class="bi bi-hourglass-split"></i>
+            Sending...
+        `;
+
+        // ==========================
+        // EmailJS
+        // ==========================
+
+        emailjs.send(
+
+            "service_ee6mtnt",
+
+            "template_npfhqlq",
+
+            {
+
+                from_name: name,
+
+                from_email: email,
+
+                subject: subject,
+
+                message: message
+
+            },
+
+            "k5uiXGSvBm4B46qt-"
+
+        )
+
+        .then(function () {
+
+            // Success Button
+
+            submitBtn.innerHTML = `
+                <i class="bi bi-check-circle-fill"></i>
+                Message Sent
+            `;
+
+            // Reset Form
+
+            contactForm.reset();
+
+            // Success Toast
+
+            if (toast) {
+
+                toast.classList.add("show");
+
+                setTimeout(() => {
+
+                    toast.classList.remove("show");
+
+                }, 3000);
+
+            }
+
+            // Restore Button
+
+            setTimeout(() => {
+
+                submitBtn.disabled = false;
+
+                submitBtn.innerHTML = `
+                    <i class="bi bi-send-fill"></i>
+                    Send Message
+                `;
+
+            }, 2000);
+
+        })
+
+        .catch(function (error) {
+
+            console.error(error);
+
+            alert("Oops! Something went wrong. Please try again.");
+
+            submitBtn.disabled = false;
+
+            submitBtn.innerHTML = `
+                <i class="bi bi-send-fill"></i>
+                Send Message
+            `;
+
+        });
+
+    });
+
+}
+/*==========================================================
+                    FOOTER SECTION
+==========================================================*/
+
+const scrollTopBtn = document.getElementById("scrollTop");
+
+// ==========================================
+// SHOW / HIDE BACK TO TOP BUTTON
+// ==========================================
+
+window.addEventListener("scroll", () => {
+
+    if (!scrollTopBtn) return;
+
+    if (window.scrollY > 500) {
+
+        scrollTopBtn.classList.add("active");
+
+    }
+
+    else {
+
+        scrollTopBtn.classList.remove("active");
+
+    }
+
+});
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+// ==========================================
+// SMOOTH SCROLL TO TOP
+// ==========================================
+
+if (scrollTopBtn) {
+
+    scrollTopBtn.addEventListener("click", () => {
+
+        window.scrollTo({
+
+            top: 0,
+
+            behavior: "smooth"
+
+        });
+
+    });
+
+}
+
+
+// ==========================================
+// FOOTER SOCIAL ICON HOVER
+// ==========================================
+
+const footerIcons = document.querySelectorAll(".footer-social a");
+
+footerIcons.forEach(icon => {
+
+    icon.addEventListener("mouseenter", () => {
+
+        icon.style.transform = "translateY(-6px) scale(1.08)";
+
+    });
+
+    icon.addEventListener("mouseleave", () => {
+
+        icon.style.transform = "";
+
+    });
+
+});
+
+
+// ==========================================
+// FOOTER BUTTON HOVER
+// ==========================================
+
+const footerButton = document.querySelector(".footer-btn");
+
+if (footerButton) {
+
+    footerButton.addEventListener("mouseenter", () => {
+
+        footerButton.style.transform = "translateY(-4px)";
+
+    });
+
+    footerButton.addEventListener("mouseleave", () => {
+
+        footerButton.style.transform = "";
+
+    });
+
+}
+
+
+// ==========================================
+// FOOTER LINKS HOVER EFFECT
+// ==========================================
+
+const footerLinks = document.querySelectorAll(".footer-links a");
+
+footerLinks.forEach(link => {
+
+    link.addEventListener("mouseenter", () => {
+
+        link.style.paddingLeft = "10px";
+
+    });
+
+    link.addEventListener("mouseleave", () => {
+
+        link.style.paddingLeft = "";
+
+    });
+
+});
+
 /* ==========================================================
    CONSOLE MESSAGE
 ========================================================== */
